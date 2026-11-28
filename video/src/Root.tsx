@@ -72,6 +72,15 @@ import { SampleTimeline } from "./vibe/samples/SampleTimeline";
 import { SampleHeatmap } from "./vibe/samples/SampleHeatmap";
 import { SampleMatrix2x2 } from "./vibe/samples/SampleMatrix2x2";
 import { HotStreakStyleSample, SAMPLE_ALL_FRAMES, SAMPLE_SHOT_FRAMES } from "./vibe/samples/HotStreakStyleSample";
+import { HotStreakV2, HOT_STREAK_FPS, HOT_STREAK_V2_FRAMES } from "./vibe/episodes/hot-streak/HotStreakV2";
+import { ACT_MAP } from "./vibe/episodes/hot-streak/timelineData";
+import { Act1Hook } from "./vibe/episodes/hot-streak/Act1Hook";
+import { Act2Evidence } from "./vibe/episodes/hot-streak/Act2Evidence";
+import { Act3Pivot } from "./vibe/episodes/hot-streak/Act3Pivot";
+import { Act4ExploreExploit } from "./vibe/episodes/hot-streak/Act4ExploreExploit";
+import { Act5Comparison } from "./vibe/episodes/hot-streak/Act5Comparison";
+import { Act6Matrix2x2 } from "./vibe/episodes/hot-streak/Act6Matrix2x2";
+import { Act7Outro } from "./vibe/episodes/hot-streak/Act7Outro";
 
 // 每个组件都注册横屏和竖屏两个版本，方便在 Studio 里预览和单独导出
 const variants = [
@@ -81,7 +90,17 @@ const variants = [
 
 export const RemotionRoot: React.FC = () => (
   <>
-    {/* 深色科技/仪器风 2D 信息图样板（《成功的科学》新版视觉方案，《方案补充》#37） */}
+    {/* 深色科技/仪器风 2D 信息图（《成功的科学》新版全片与样板，《方案补充》#37） */}
+    <Folder name="VibeEpisodes">
+      <Composition id="HotStreak-V2" component={HotStreakV2} durationInFrames={HOT_STREAK_V2_FRAMES} fps={HOT_STREAK_FPS} width={1920} height={1080} />
+      <Composition id="HotStreak-V2-Act1" component={Act1Hook} durationInFrames={ACT_MAP.act1.durationInFrames} fps={HOT_STREAK_FPS} width={1920} height={1080} />
+      <Composition id="HotStreak-V2-Act2" component={Act2Evidence} durationInFrames={ACT_MAP.act2.durationInFrames} fps={HOT_STREAK_FPS} width={1920} height={1080} />
+      <Composition id="HotStreak-V2-Act3" component={Act3Pivot} durationInFrames={ACT_MAP.act3.durationInFrames} fps={HOT_STREAK_FPS} width={1920} height={1080} />
+      <Composition id="HotStreak-V2-Act4" component={Act4ExploreExploit} durationInFrames={ACT_MAP.act4.durationInFrames} fps={HOT_STREAK_FPS} width={1920} height={1080} />
+      <Composition id="HotStreak-V2-Act5" component={Act5Comparison} durationInFrames={ACT_MAP.act5.durationInFrames} fps={HOT_STREAK_FPS} width={1920} height={1080} />
+      <Composition id="HotStreak-V2-Act6" component={Act6Matrix2x2} durationInFrames={ACT_MAP.act6.durationInFrames} fps={HOT_STREAK_FPS} width={1920} height={1080} />
+      <Composition id="HotStreak-V2-Act7" component={Act7Outro} durationInFrames={ACT_MAP.act7.durationInFrames} fps={HOT_STREAK_FPS} width={1920} height={1080} />
+    </Folder>
     <Folder name="VibeSamples">
       <Composition id="Vibe-Sample-All" component={HotStreakStyleSample} durationInFrames={SAMPLE_ALL_FRAMES} fps={30} width={1920} height={1080} />
       <Composition id="Vibe-Sample-Timeline" component={SampleTimeline} durationInFrames={SAMPLE_SHOT_FRAMES} fps={30} width={1920} height={1080} />

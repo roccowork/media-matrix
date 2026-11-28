@@ -1,0 +1,549 @@
+{
+  "id": "2026-11-17-hot-streak-v2",
+  "title": "天才不是一种人，是一段时间（2D仪器风）",
+  "fps": 30,
+  "totalFrames": 4335,
+  "shots": [
+    {
+      "n": 1,
+      "config": {
+        "duration": 144.5
+      }
+    }
+  ],
+  "audio": {
+    "mode": "voice",
+    "voice": [
+      {
+        "src": "voice/2026-11-17-hot-streak/01-dd34266218.mp3",
+        "at": 0.533,
+        "dur": 4.152,
+        "text": "假如把你的一生摊开，从第一份工作，到最后一天。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/02-ec38353e83.mp3",
+        "at": 5.167,
+        "dur": 2.4,
+        "text": "你会看到，大部分日子是暗的。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/03-5b1c062ae3.mp3",
+        "at": 8.067,
+        "dur": 2.64,
+        "text": "但中间有那么四五年，突然亮了。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/04-a0a79f9e4e.mp3",
+        "at": 11.167,
+        "dur": 2.952,
+        "text": "那几年，你拿出来的东西，一件比一件好。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/05-12a2439a3b.mp3",
+        "at": 14.6,
+        "dur": 2.232,
+        "text": "我们管这样的人，叫天才。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/06-d724d7beab.mp3",
+        "at": 17.333,
+        "dur": 4.8,
+        "text": "可科学家发现：天才不是一种人，是一段时间。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/07-a7f30e5eab.mp3",
+        "at": 23.533,
+        "dur": 4.872,
+        "text": "他们翻遍了两万多名科学家、四千多位导演、两千多位画家的一生。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/08-a562fa48e5.mp3",
+        "at": 28.9,
+        "dur": 3.36,
+        "text": "不只是名人，更多是没人听说过的普通人。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/09-a06b43b315.mp3",
+        "at": 32.733,
+        "dur": 4.008,
+        "text": "让 AI 读完他们的每一篇论文、每一部电影、每一幅画。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/10-974e1f6fc0.mp3",
+        "at": 37.2,
+        "dur": 5.352,
+        "text": "结果，大多数人的一生里，都藏着这样一段高光期。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/11-02b414e0db.mp3",
+        "at": 43.033,
+        "dur": 3.84,
+        "text": "平均四五年，一辈子最好的作品，几乎都挤在里面。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/12-3b6ed25fb5.mp3",
+        "at": 47.367,
+        "dur": 3.912,
+        "text": "更反直觉的是：它什么时候来，几乎是随机的。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/13-75f427408d.mp3",
+        "at": 51.767,
+        "dur": 3.36,
+        "text": "有人刚入行就来了，有人干了很多年才等到。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/14-8b9e47bcee.mp3",
+        "at": 56.467,
+        "dur": 3.6,
+        "text": "所以真正的问题，不是\"我是不是天才\"。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/15-f8bddee442.mp3",
+        "at": 60.6,
+        "dur": 3.432,
+        "text": "而是：那四五年来的时候，你接不接得住？",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/16-c968249e49.mp3",
+        "at": 64.533,
+        "dur": 3.768,
+        "text": "科学家在高光期的前面，找到了同一个前兆。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/17-13866b5bdc.mp3",
+        "at": 69.533,
+        "dur": 1.848,
+        "text": "第一个动作：乱试。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/18-5b21fa31f1.mp3",
+        "at": 71.867,
+        "dur": 6.72,
+        "text": "爆发前那几年，他们的作品东一榔头西一棒子，风格换来换去，题目跳来跳去。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/19-7fb3b9cf4a.mp3",
+        "at": 79.1,
+        "dur": 2.808,
+        "text": "在外人看来，这叫不专一、瞎折腾。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/20-b88bc03484.mp3",
+        "at": 82.4,
+        "dur": 1.68,
+        "text": "第二个动作：收。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/21-e984d8b451.mp3",
+        "at": 84.567,
+        "dur": 4.392,
+        "text": "某一天，他们不再四处乱跑，把所有力气砸向同一个方向。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/22-dc45fe0b77.mp3",
+        "at": 89.467,
+        "dur": 2.16,
+        "text": "紧接着，高光期就来了。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/23-d3e1bb6860.mp3",
+        "at": 93.1,
+        "dur": 2.472,
+        "text": "而且，两个动作缺一不可。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/24-90eebcc30f.mp3",
+        "at": 96.033,
+        "dur": 3.768,
+        "text": "只乱试、不收的人，一辈子都在起跑线上热身。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/25-064f090873.mp3",
+        "at": 100.267,
+        "dur": 3.528,
+        "text": "只死磕、不试的人，可能一开始就挖错了地方。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/26-994c2c32ee.mp3",
+        "at": 104.3,
+        "dur": 3.84,
+        "text": "只有先试、再收，才最可能接住那四五年。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/27-304d28d7c5.mp3",
+        "at": 109.433,
+        "dur": 2.808,
+        "text": "你可以对照一下，你现在在哪一格。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/28-fe69bd34e7.mp3",
+        "at": 112.733,
+        "dur": 2.712,
+        "text": "试得少，也没收：你还在原地。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/29-a44ad879df.mp3",
+        "at": 115.933,
+        "dur": 3.192,
+        "text": "一直在试，从来没收：该挑一个方向了。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/30-f265c2e4a6.mp3",
+        "at": 119.633,
+        "dur": 3.288,
+        "text": "早早就收，没怎么试过：小心挖错了坑。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/31-c7fecb2e15.mp3",
+        "at": 123.433,
+        "dur": 4.632,
+        "text": "试过了，也收了：别慌，你的那四五年，可能就在前面。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/32-5806612838.mp3",
+        "at": 129.633,
+        "dur": 4.008,
+        "text": "科学家也承认：试多久才算够，还没有答案。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/33-31cee70f32.mp3",
+        "at": 134.2,
+        "dur": 1.44,
+        "text": "但至少我们知道了——",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/34-f956d5904a.mp3",
+        "at": 136.167,
+        "dur": 1.848,
+        "text": "天才不是一种人。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-11-17-hot-streak/35-142891d75c.mp3",
+        "at": 138.567,
+        "dur": 3.12,
+        "text": "是你一生中，被你自己接住的那四五年。",
+        "volume": 1.0
+      }
+    ],
+    "sfx": [
+      {
+        "src": "sfx/ai100/flash.mp3",
+        "at": 8.567,
+        "volume": 0.78,
+        "note": "高光期骤然点燃"
+      },
+      {
+        "src": "sfx/pop.mp3",
+        "at": 11.267,
+        "volume": 0.55,
+        "note": "代表作卡片 1 弹出"
+      },
+      {
+        "src": "sfx/pop.mp3",
+        "at": 11.8,
+        "volume": 0.55,
+        "note": "代表作卡片 2 弹出"
+      },
+      {
+        "src": "sfx/pop.mp3",
+        "at": 12.4,
+        "volume": 0.55,
+        "note": "代表作卡片 3 弹出"
+      },
+      {
+        "src": "sfx/pop.mp3",
+        "at": 13.0,
+        "volume": 0.55,
+        "note": "代表作卡片 4 弹出"
+      },
+      {
+        "src": "sfx/ding.mp3",
+        "at": 14.6,
+        "volume": 0.62,
+        "note": "天才标签出现"
+      },
+      {
+        "src": "sfx/impact.mp3",
+        "at": 17.333,
+        "volume": 0.78,
+        "note": "核心大标题翻转定格"
+      },
+      {
+        "src": "sfx/ai100/whoosh.mp3",
+        "at": 23.033,
+        "volume": 0.52,
+        "note": "转场进入第2幕"
+      },
+      {
+        "src": "sfx/designed-body/shimmer.mp3",
+        "at": 32.733,
+        "volume": 0.65,
+        "note": "AI 深度学习扫描光幕"
+      },
+      {
+        "src": "sfx/tick.mp3",
+        "at": 37.2,
+        "volume": 0.48,
+        "note": "高光热力段批量点燃 1"
+      },
+      {
+        "src": "sfx/tick.mp3",
+        "at": 37.833,
+        "volume": 0.48,
+        "note": "高光热力段批量点燃 2"
+      },
+      {
+        "src": "sfx/tick.mp3",
+        "at": 38.5,
+        "volume": 0.48,
+        "note": "高光热力段批量点燃 3"
+      },
+      {
+        "src": "sfx/ding.mp3",
+        "at": 51.767,
+        "volume": 0.66,
+        "note": "早发/晚成对照高亮"
+      },
+      {
+        "src": "sfx/ai100/whoosh.mp3",
+        "at": 55.967,
+        "volume": 0.52,
+        "note": "转场进入第3幕"
+      },
+      {
+        "src": "sfx/slam.mp3",
+        "at": 57.267,
+        "volume": 0.62,
+        "note": "划除伪命题"
+      },
+      {
+        "src": "sfx/ding.mp3",
+        "at": 60.6,
+        "volume": 0.62,
+        "note": "待点燃高光窗口浮现"
+      },
+      {
+        "src": "sfx/whip.mp3",
+        "at": 64.533,
+        "volume": 0.68,
+        "note": "倒带锁定前兆区间"
+      },
+      {
+        "src": "sfx/ai100/whoosh.mp3",
+        "at": 69.067,
+        "volume": 0.52,
+        "note": "转场进入第4幕"
+      },
+      {
+        "src": "sfx/pop.mp3",
+        "at": 69.633,
+        "volume": 0.48,
+        "note": "探索分支节点 1 弹出"
+      },
+      {
+        "src": "sfx/pop.mp3",
+        "at": 70.067,
+        "volume": 0.48,
+        "note": "探索分支节点 2 弹出"
+      },
+      {
+        "src": "sfx/pop.mp3",
+        "at": 70.6,
+        "volume": 0.48,
+        "note": "探索分支节点 3 弹出"
+      },
+      {
+        "src": "sfx/pop.mp3",
+        "at": 71.067,
+        "volume": 0.48,
+        "note": "探索分支节点 4 弹出"
+      },
+      {
+        "src": "sfx/pop.mp3",
+        "at": 71.6,
+        "volume": 0.48,
+        "note": "探索分支节点 5 弹出"
+      },
+      {
+        "src": "sfx/pop.mp3",
+        "at": 72.067,
+        "volume": 0.48,
+        "note": "探索分支节点 6 弹出"
+      },
+      {
+        "src": "sfx/tick.mp3",
+        "at": 79.133,
+        "volume": 0.52,
+        "note": "外界质疑弹幕 1"
+      },
+      {
+        "src": "sfx/tick.mp3",
+        "at": 79.533,
+        "volume": 0.52,
+        "note": "外界质疑弹幕 2"
+      },
+      {
+        "src": "sfx/tick.mp3",
+        "at": 79.933,
+        "volume": 0.52,
+        "note": "外界质疑弹幕 3"
+      },
+      {
+        "src": "sfx/tick.mp3",
+        "at": 80.333,
+        "volume": 0.52,
+        "note": "外界质疑弹幕 4"
+      },
+      {
+        "src": "sfx/rise.mp3",
+        "at": 82.7,
+        "volume": 0.74,
+        "note": "所有分支磁吸收拢汇聚"
+      },
+      {
+        "src": "sfx/impact.mp3",
+        "at": 89.467,
+        "volume": 0.84,
+        "note": "靶心引爆高光期"
+      },
+      {
+        "src": "sfx/ai100/flash.mp3",
+        "at": 89.567,
+        "volume": 0.62,
+        "note": "高光光轨展开"
+      },
+      {
+        "src": "sfx/ai100/whoosh.mp3",
+        "at": 92.633,
+        "volume": 0.52,
+        "note": "转场进入第5幕"
+      },
+      {
+        "src": "sfx/pop.mp3",
+        "at": 96.033,
+        "volume": 0.58,
+        "note": "左卡：只乱试不收"
+      },
+      {
+        "src": "sfx/slam.mp3",
+        "at": 100.267,
+        "volume": 0.58,
+        "note": "中卡：只死磕不试"
+      },
+      {
+        "src": "sfx/ding.mp3",
+        "at": 104.3,
+        "volume": 0.72,
+        "note": "右卡：先试再收最佳路径"
+      },
+      {
+        "src": "sfx/ai100/flash.mp3",
+        "at": 104.433,
+        "volume": 0.55,
+        "note": "最佳路径高光闪烁"
+      },
+      {
+        "src": "sfx/ai100/whoosh.mp3",
+        "at": 108.967,
+        "volume": 0.52,
+        "note": "转场进入第6幕"
+      },
+      {
+        "src": "sfx/tick.mp3",
+        "at": 112.733,
+        "volume": 0.55,
+        "note": "左下格高亮"
+      },
+      {
+        "src": "sfx/tick.mp3",
+        "at": 115.933,
+        "volume": 0.55,
+        "note": "右下格高亮"
+      },
+      {
+        "src": "sfx/slam.mp3",
+        "at": 119.633,
+        "volume": 0.55,
+        "note": "左上格高亮"
+      },
+      {
+        "src": "sfx/ding.mp3",
+        "at": 123.433,
+        "volume": 0.74,
+        "note": "右上目标象限锁定"
+      },
+      {
+        "src": "sfx/designed-body/shimmer.mp3",
+        "at": 123.567,
+        "volume": 0.55,
+        "note": "右上目标象限呼吸发光"
+      },
+      {
+        "src": "sfx/ai100/whoosh.mp3",
+        "at": 129.133,
+        "volume": 0.5,
+        "note": "转场进入第7幕"
+      },
+      {
+        "src": "sfx/whip.mp3",
+        "at": 134.2,
+        "volume": 0.52,
+        "note": "回环切回人生时间轴"
+      },
+      {
+        "src": "sfx/impact.mp3",
+        "at": 136.167,
+        "volume": 0.72,
+        "note": "金句第一行定格"
+      },
+      {
+        "src": "sfx/designed-body/shimmer.mp3",
+        "at": 138.567,
+        "volume": 0.78,
+        "note": "高光点燃与终极金句"
+      },
+      {
+        "src": "sfx/ding.mp3",
+        "at": 138.767,
+        "volume": 0.64,
+        "note": "终极金句落槌余韵"
+      }
+    ],
+    "subtitles": true
+  }
+}
