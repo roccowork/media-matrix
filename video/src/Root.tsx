@@ -68,6 +68,10 @@ import { ATTENTION_SPACE_DURATION, AttentionSpace } from "./science/three/Attent
 import sampleAuto from "../public/frontier/2026-11-01/auto.json";
 import { Frontier, FPS as FRONTIER_FPS, getFrontierDuration } from "./frontier/Frontier";
 import { captions as frontier20261101, voiceDuration as frontier20261101Voice } from "./frontier/episodes/2026-11-01.captions";
+import { SampleTimeline } from "./vibe/samples/SampleTimeline";
+import { SampleHeatmap } from "./vibe/samples/SampleHeatmap";
+import { SampleMatrix2x2 } from "./vibe/samples/SampleMatrix2x2";
+import { HotStreakStyleSample, SAMPLE_ALL_FRAMES, SAMPLE_SHOT_FRAMES } from "./vibe/samples/HotStreakStyleSample";
 
 // 每个组件都注册横屏和竖屏两个版本，方便在 Studio 里预览和单独导出
 const variants = [
@@ -77,6 +81,13 @@ const variants = [
 
 export const RemotionRoot: React.FC = () => (
   <>
+    {/* 深色科技/仪器风 2D 信息图样板（《成功的科学》新版视觉方案，《方案补充》#37） */}
+    <Folder name="VibeSamples">
+      <Composition id="Vibe-Sample-All" component={HotStreakStyleSample} durationInFrames={SAMPLE_ALL_FRAMES} fps={30} width={1920} height={1080} />
+      <Composition id="Vibe-Sample-Timeline" component={SampleTimeline} durationInFrames={SAMPLE_SHOT_FRAMES} fps={30} width={1920} height={1080} />
+      <Composition id="Vibe-Sample-Heatmap" component={SampleHeatmap} durationInFrames={SAMPLE_SHOT_FRAMES} fps={30} width={1920} height={1080} />
+      <Composition id="Vibe-Sample-Matrix2x2" component={SampleMatrix2x2} durationInFrames={SAMPLE_SHOT_FRAMES} fps={30} width={1920} height={1080} />
+    </Folder>
     {/* 「AI 科普」横屏（默认 1 分钟）：数据由 tools/make_explainer.py 生成，渲染时 --props 传入；默认数据是一条短样片，方便在 Studio 里预览 */}
     {/* 「AI 科普」自己的镜头库（src/science/） */}
     <Folder name="Science">
