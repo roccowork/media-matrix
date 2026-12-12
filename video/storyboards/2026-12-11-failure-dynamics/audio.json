@@ -1,0 +1,526 @@
+{
+  "id": "2026-12-11-failure-dynamics",
+  "title": "为什么有人连败十次突然翻盘，有人却败了一辈子？",
+  "fps": 30,
+  "totalFrames": 3298,
+  "shots": [
+    {
+      "n": 1,
+      "config": {
+        "duration": 109.9333
+      }
+    }
+  ],
+  "audio": {
+    "mode": "voice",
+    "voice": [
+      {
+        "src": "voice/2026-12-11-failure-dynamics/01-aba3ea4853.mp3",
+        "at": 0.1,
+        "dur": 3.192,
+        "text": "失败乃成功之母，可能是骗你最狠的一句话。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-12-11-failure-dynamics/02-5cae210258.mp3",
+        "at": 3.567,
+        "dur": 5.28,
+        "text": "现实里，两个人同样连败五次，一个突然翻盘，一个彻底出局。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-12-11-failure-dynamics/03-354efc8911.mp3",
+        "at": 9.067,
+        "dur": 5.112,
+        "text": "自然杂志追踪了七十七万份科研申请，和五万八千家创业公司。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-12-11-failure-dynamics/04-ca042dd67b.mp3",
+        "at": 14.4,
+        "dur": 4.728,
+        "text": "第一个反常识真相：赢家和输家，吃的败仗几乎一样多。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-12-11-failure-dynamics/05-66d3836b50.mp3",
+        "at": 19.333,
+        "dur": 3.528,
+        "text": "真正决定生死的，根本不是谁更能扛。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-12-11-failure-dynamics/06-75e682d206.mp3",
+        "at": 23.167,
+        "dur": 4.56,
+        "text": "更吓人的是：谁能成、谁会废，早在第二次尝试就分叉了。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-12-11-failure-dynamics/07-9d197afa25.mp3",
+        "at": 27.933,
+        "dur": 3.84,
+        "text": "科学家把这条生死分界线，叫做失败的临界点。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-12-11-failure-dynamics/08-c5abc34610.mp3",
+        "at": 32.1,
+        "dur": 3.12,
+        "text": "掉进泥潭的人，犯了两个致命错误。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-12-11-failure-dynamics/09-af2d865648.mp3",
+        "at": 35.433,
+        "dur": 4.152,
+        "text": "第一：每次一败，就全盘否定，把之前的全砸了重来。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-12-11-failure-dynamics/10-bfa2fd78ba.mp3",
+        "at": 39.8,
+        "dur": 3.528,
+        "text": "看着一直在努力，其实每次都在交第一回的学费。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-12-11-failure-dynamics/11-c8fb4e5e1e.mp3",
+        "at": 43.533,
+        "dur": 4.392,
+        "text": "而跨过临界线的人，每次只做一件事：留对的，换错的。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-12-11-failure-dynamics/12-bd8f5da454.mp3",
+        "at": 48.233,
+        "dur": 4.152,
+        "text": "这还不算完，还有第二个更隐蔽的信号：间隔时间。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-12-11-failure-dynamics/13-096ebdcd05.mp3",
+        "at": 52.6,
+        "dur": 5.04,
+        "text": "最终出局的人，越败越犹豫，两次出手的间隔越拖越长。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-12-11-failure-dynamics/14-3c49b67229.mp3",
+        "at": 57.867,
+        "dur": 4.08,
+        "text": "而最终翻盘的人，恰恰相反：失败间隔一次比一次短。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-12-11-failure-dynamics/15-7df01ac1a8.mp3",
+        "at": 62.167,
+        "dur": 4.248,
+        "text": "因为你留住了上一次七成的底子，下一次出手自然更快。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-12-11-failure-dynamics/16-72f82c11a1.mp3",
+        "at": 66.7,
+        "dur": 3.912,
+        "text": "把这两个指标叠在一起，你就能立刻测出自己的结局。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-12-11-failure-dynamics/17-f3188b164d.mp3",
+        "at": 70.833,
+        "dur": 4.632,
+        "text": "改得全盘推翻、出手还越来越慢：这是溃败区，趁早停手。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-12-11-failure-dynamics/18-62694212b8.mp3",
+        "at": 75.667,
+        "dur": 5.04,
+        "text": "出手很快、但每次都换新花样乱撞：这是盲目折腾，纯耗体力。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-12-11-failure-dynamics/19-a8e32d6127.mp3",
+        "at": 80.933,
+        "dur": 5.76,
+        "text": "每次都在微调、但半年才憋出一次：这是完美主义陷阱，反馈早凉了。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-12-11-failure-dynamics/20-e181fc2510.mp3",
+        "at": 86.9,
+        "dur": 4.8,
+        "text": "只有留住有效底子加上越试越快，你才真正站在翻盘区。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-12-11-failure-dynamics/21-c6567261a1.mp3",
+        "at": 92.1,
+        "dur": 2.808,
+        "text": "所以别再问自己还能不能再熬一次了。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-12-11-failure-dynamics/22-6a42f6f2de.mp3",
+        "at": 95.133,
+        "dur": 4.872,
+        "text": "去查查你最近两次受挫：保留了多少旧底子？间隔有没有变短？",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-12-11-failure-dynamics/23-069bf2413a.mp3",
+        "at": 100.233,
+        "dur": 2.712,
+        "text": "失败本身，从来不会教你任何东西。",
+        "volume": 1.0
+      },
+      {
+        "src": "voice/2026-12-11-failure-dynamics/24-d584596faf.mp3",
+        "at": 103.233,
+        "dur": 4.872,
+        "text": "带着上一次的底子、更快地打出下一枪，你才跨过了成功的临界点。",
+        "volume": 1.0
+      }
+    ],
+    "sfx": [
+      {
+        "src": "sfx/impact.mp3",
+        "at": 0.067,
+        "volume": 0.78,
+        "note": "开场名言登场"
+      },
+      {
+        "src": "sfx/slam.mp3",
+        "at": 1.133,
+        "volume": 0.85,
+        "note": "红斜杠一刀劈碎名言"
+      },
+      {
+        "src": "sfx/whip.mp3",
+        "at": 3.5,
+        "volume": 0.52,
+        "note": "切入双轨赛跑"
+      },
+      {
+        "src": "sfx/tick.mp3",
+        "at": 4.0,
+        "volume": 0.45,
+        "note": "连败红叉 #1"
+      },
+      {
+        "src": "sfx/tick.mp3",
+        "at": 4.4,
+        "volume": 0.45,
+        "note": "连败红叉 #2"
+      },
+      {
+        "src": "sfx/tick.mp3",
+        "at": 4.8,
+        "volume": 0.45,
+        "note": "连败红叉 #3"
+      },
+      {
+        "src": "sfx/tick.mp3",
+        "at": 5.2,
+        "volume": 0.45,
+        "note": "连败红叉 #4"
+      },
+      {
+        "src": "sfx/tick.mp3",
+        "at": 5.6,
+        "volume": 0.45,
+        "note": "连败红叉 #5"
+      },
+      {
+        "src": "sfx/ai100/flash.mp3",
+        "at": 6.3,
+        "volume": 0.75,
+        "note": "上轨第6次金色翻盘"
+      },
+      {
+        "src": "sfx/whip.mp3",
+        "at": 9.0,
+        "volume": 0.52,
+        "note": "切入Nature样本数据"
+      },
+      {
+        "src": "sfx/ding.mp3",
+        "at": 9.8,
+        "volume": 0.62,
+        "note": "776,721定格"
+      },
+      {
+        "src": "sfx/ding.mp3",
+        "at": 11.3,
+        "volume": 0.62,
+        "note": "58,111定格"
+      },
+      {
+        "src": "sfx/pop.mp3",
+        "at": 14.333,
+        "volume": 0.55,
+        "note": "切入双柱对比"
+      },
+      {
+        "src": "sfx/slam.mp3",
+        "at": 16.033,
+        "volume": 0.68,
+        "note": "双柱咔哒齐平"
+      },
+      {
+        "src": "sfx/whip.mp3",
+        "at": 19.267,
+        "volume": 0.58,
+        "note": "切入极简问号标靶"
+      },
+      {
+        "src": "sfx/ai100/whoosh.mp3",
+        "at": 23.1,
+        "volume": 0.55,
+        "note": "放大推进至TRY #02"
+      },
+      {
+        "src": "sfx/impact.mp3",
+        "at": 24.7,
+        "volume": 0.78,
+        "note": "TRY #02 轨迹撕裂分叉"
+      },
+      {
+        "src": "sfx/rise.mp3",
+        "at": 27.867,
+        "volume": 0.62,
+        "note": "激光临界线扫过"
+      },
+      {
+        "src": "sfx/ai100/flash.mp3",
+        "at": 29.067,
+        "volume": 0.72,
+        "note": "临界点激光点亮"
+      },
+      {
+        "src": "sfx/whip.mp3",
+        "at": 32.033,
+        "volume": 0.5,
+        "note": "切入泥潭警告区"
+      },
+      {
+        "src": "sfx/slam.mp3",
+        "at": 32.833,
+        "volume": 0.68,
+        "note": "ERROR 01 砸出"
+      },
+      {
+        "src": "sfx/slam.mp3",
+        "at": 33.533,
+        "volume": 0.68,
+        "note": "ERROR 02 砸出"
+      },
+      {
+        "src": "sfx/pop.mp3",
+        "at": 35.367,
+        "volume": 0.52,
+        "note": "4块积木入场"
+      },
+      {
+        "src": "sfx/slam.mp3",
+        "at": 36.967,
+        "volume": 0.8,
+        "note": "整排砸碎清零"
+      },
+      {
+        "src": "sfx/tick.mp3",
+        "at": 39.733,
+        "volume": 0.55,
+        "note": "30%闪红归零"
+      },
+      {
+        "src": "sfx/tick.mp3",
+        "at": 41.033,
+        "volume": 0.55,
+        "note": "25%闪红归零"
+      },
+      {
+        "src": "sfx/whip.mp3",
+        "at": 43.467,
+        "volume": 0.55,
+        "note": "切入精密换件"
+      },
+      {
+        "src": "sfx/pop.mp3",
+        "at": 44.767,
+        "volume": 0.62,
+        "note": "锁定3块亮金底子"
+      },
+      {
+        "src": "sfx/ding.mp3",
+        "at": 45.667,
+        "volume": 0.78,
+        "note": "抽换红块总分飙升85%"
+      },
+      {
+        "src": "sfx/whip.mp3",
+        "at": 48.167,
+        "volume": 0.58,
+        "note": "横滑切出间隔时间秒表"
+      },
+      {
+        "src": "sfx/tick.mp3",
+        "at": 49.667,
+        "volume": 0.55,
+        "note": "秒表走针重音"
+      },
+      {
+        "src": "sfx/tick.mp3",
+        "at": 52.933,
+        "volume": 0.5,
+        "note": "1个月"
+      },
+      {
+        "src": "sfx/tick.mp3",
+        "at": 53.933,
+        "volume": 0.5,
+        "note": "4个月"
+      },
+      {
+        "src": "sfx/slam.mp3",
+        "at": 55.033,
+        "volume": 0.62,
+        "note": "1年熄火"
+      },
+      {
+        "src": "sfx/whip.mp3",
+        "at": 57.8,
+        "volume": 0.55,
+        "note": "切入亮金压缩连击"
+      },
+      {
+        "src": "sfx/pop.mp3",
+        "at": 58.3,
+        "volume": 0.55,
+        "note": "加速出手 #1"
+      },
+      {
+        "src": "sfx/pop.mp3",
+        "at": 58.9,
+        "volume": 0.6000000000000001,
+        "note": "加速出手 #2"
+      },
+      {
+        "src": "sfx/pop.mp3",
+        "at": 59.4,
+        "volume": 0.65,
+        "note": "加速出手 #3"
+      },
+      {
+        "src": "sfx/pop.mp3",
+        "at": 59.8,
+        "volume": 0.7000000000000001,
+        "note": "加速出手 #4"
+      },
+      {
+        "src": "sfx/impact.mp3",
+        "at": 60.133,
+        "volume": 0.82,
+        "note": "高速撞击靶心爆发"
+      },
+      {
+        "src": "sfx/pop.mp3",
+        "at": 62.1,
+        "volume": 0.55,
+        "note": "切入70%复用效率对比"
+      },
+      {
+        "src": "sfx/ding.mp3",
+        "at": 63.5,
+        "volume": 0.65,
+        "note": "30%耗时优势亮起"
+      },
+      {
+        "src": "sfx/ai100/whoosh.mp3",
+        "at": 66.633,
+        "volume": 0.58,
+        "note": "2x2坐标轴高速拼合"
+      },
+      {
+        "src": "sfx/slam.mp3",
+        "at": 70.833,
+        "volume": 0.62,
+        "note": "左下溃败区红灯"
+      },
+      {
+        "src": "sfx/tick.mp3",
+        "at": 75.667,
+        "volume": 0.6,
+        "note": "右下盲目折腾蓝灯"
+      },
+      {
+        "src": "sfx/tick.mp3",
+        "at": 80.933,
+        "volume": 0.6,
+        "note": "左上完美主义黄灯"
+      },
+      {
+        "src": "sfx/ding.mp3",
+        "at": 86.9,
+        "volume": 0.78,
+        "note": "右上翻盘区金光锁定"
+      },
+      {
+        "src": "sfx/designed-body/shimmer.mp3",
+        "at": 87.133,
+        "volume": 0.58,
+        "note": "翻盘区冲破临界线"
+      },
+      {
+        "src": "sfx/whip.mp3",
+        "at": 92.033,
+        "volume": 0.55,
+        "note": "切入极简大字"
+      },
+      {
+        "src": "sfx/slam.mp3",
+        "at": 92.933,
+        "volume": 0.72,
+        "note": "一刀划掉再熬一次"
+      },
+      {
+        "src": "sfx/pop.mp3",
+        "at": 95.067,
+        "volume": 0.55,
+        "note": "切入双仪表盘"
+      },
+      {
+        "src": "sfx/ding.mp3",
+        "at": 96.367,
+        "volume": 0.65,
+        "note": "复用率UP"
+      },
+      {
+        "src": "sfx/ding.mp3",
+        "at": 97.467,
+        "volume": 0.68,
+        "note": "出手间隔DOWN"
+      },
+      {
+        "src": "sfx/impact.mp3",
+        "at": 100.233,
+        "volume": 0.78,
+        "note": "第一行金句落槌"
+      },
+      {
+        "src": "sfx/designed-body/shimmer.mp3",
+        "at": 103.3,
+        "volume": 0.78,
+        "note": "终极金句与临界线冲顶"
+      },
+      {
+        "src": "sfx/ding.mp3",
+        "at": 104.967,
+        "volume": 0.66,
+        "note": "终极余韵"
+      }
+    ],
+    "subtitles": true
+  }
+}

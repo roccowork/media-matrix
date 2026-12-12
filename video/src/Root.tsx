@@ -81,6 +81,7 @@ import { Act4ExploreExploit } from "./vibe/episodes/hot-streak/Act4ExploreExploi
 import { Act5Comparison } from "./vibe/episodes/hot-streak/Act5Comparison";
 import { Act6Matrix2x2 } from "./vibe/episodes/hot-streak/Act6Matrix2x2";
 import { Act7Outro } from "./vibe/episodes/hot-streak/Act7Outro";
+import { FailureDynamicsEP2, EP2_FPS, EP2_TOTAL_FRAMES } from "./vibe/episodes/failure-dynamics/FailureDynamics";
 
 // 每个组件都注册横屏和竖屏两个版本，方便在 Studio 里预览和单独导出
 const variants = [
@@ -92,6 +93,7 @@ export const RemotionRoot: React.FC = () => (
   <>
     {/* 深色科技/仪器风 2D 信息图（《成功的科学》新版全片与样板，《方案补充》#37） */}
     <Folder name="VibeEpisodes">
+      <Composition id="FailureDynamics-EP2" component={FailureDynamicsEP2} durationInFrames={EP2_TOTAL_FRAMES} fps={EP2_FPS} width={1920} height={1080} />
       <Composition id="HotStreak-V2" component={HotStreakV2} durationInFrames={HOT_STREAK_V2_FRAMES} fps={HOT_STREAK_FPS} width={1920} height={1080} />
       <Composition id="HotStreak-V2-Act1" component={Act1Hook} durationInFrames={ACT_MAP.act1.durationInFrames} fps={HOT_STREAK_FPS} width={1920} height={1080} />
       <Composition id="HotStreak-V2-Act2" component={Act2Evidence} durationInFrames={ACT_MAP.act2.durationInFrames} fps={HOT_STREAK_FPS} width={1920} height={1080} />
